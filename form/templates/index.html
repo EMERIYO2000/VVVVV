@@ -1,0 +1,35 @@
+    <head>
+        <title>Home</title>
+    </head>
+    <link rel="stylesheet" href="static/css/style.css">
+<body>
+    {% extends "nav.html" %}
+    {% block content%}
+    <div>
+        {% if username %}
+            
+            <h2>Bienvenue {{username}} </h2>
+        {% endif%}
+    </div>
+    <div class="publier">
+        <input type="search" name="search" id="search"><input type="submit" value="Rechercher">
+    </div>
+    <hr>
+    <div class="publication">
+        <div class="description">
+            <p>Le modèle OSI (Open Systems Interconnections) permet de normaliser et hiérarchiser <br> les différents protocoles qui entrent en jeu dans un réseau (et il y en a beaucoup !).</p>
+            <img src="static/image/8k-space-6hgjkf0fx2v4hczy.jpg" alt="">
+        </div>
+        <textarea name="" id="" cols="60" rows="2"></textarea><input type="submit" value="commenter">
+    </div>
+    <hr>
+    <div class="publication">
+        <div class="description">
+            <p>Le modèle OSI (Open Systems Interconnections) permet de normaliser et hiérarchiser <br> les différents protocoles qui entrent en jeu dans un réseau (et il y en a beaucoup !).</p>
+            <img src="static/image/8k-space-6hgjkf0fx2v4hczy.jpg" alt="">
+        </div>
+        <textarea name="" id="" cols="60" rows="2"></textarea><input type="submit" value="commenter">
+    </div>
+</body>
+</html>
+{%  endblock %}

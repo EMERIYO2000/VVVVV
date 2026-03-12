@@ -1,0 +1,19 @@
+    <style>
+        ul{
+            list-style: none;
+            display: flex;
+            background-color: aquamarine;
+        }
+        li{
+            padding: 10px 100px;
+        }
+        a{
+            text-decoration: none;
+        }  
+    </style>
+    <ul class="nav">
+        <li class="u_nav"><a href="{{url_for('home')}}">Acceuil</a></li>
+        <li class="u_nav"><a href="{{url_for('menu')}}">Menu</a></li>
+        <li class=""><a href="{{url_for('signup')}}">S'inscrire</a></li>
+    </ul>{% block content %}
+{% endblock %}

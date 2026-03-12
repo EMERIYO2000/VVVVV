@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% extends "nav.html" %}
+    {% block content%}
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="{{url_for('home')}}">Retourner à la page d'acceuil</a></li>
+        <li><a href="#">Paramètre</a></li>
+        <li><a href="#">Profil</a></li>
+        <li><a href="#">Changer le compte</a></li>
+        <li><a href="#">Identification</a></li>
+    </ul>
+</body>
+</html>
+{% endblock %}

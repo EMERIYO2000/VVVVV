@@ -1,0 +1,46 @@
+hr{
+            width: 500px;
+            margin: 10px 40px;
+        }
+        input{
+            width: 500PX;
+            height: 30px;
+            border-radius: 5px;
+        }
+        textarea{
+            width: 500PX;
+            height: 25px;
+            border-radius: 5px;
+        }
+        .publier, .publication{
+            margin: 10px 40px;
+        }
+        .publier input[type='submit']{
+            margin: -5px;
+            width: 100px;
+            height: 30px;
+            border-radius: 5px 5px 50px;
+            border: none;
+            background-color: rgb(0, 77, 77);
+        }
+        .publier input[type='submit']:hover{
+            cursor: pointer;
+            background-color: rgb(0, 99, 99);
+        }
+        .publication input[type='submit']{
+            margin: -70px;
+            width: 100px;
+            height: 30px;
+            border-radius: 5px 5px 50px;
+            border: none;
+            background-color: rgb(0, 77, 77);
+        }
+        .publication input[type='submit']:hover{
+            cursor: pointer;
+            background-color: rgb(0, 99, 99);
+        }
+        img{
+            width: 500px;
+            height: 300px;
+            border-radius: 10px 10px 0px 0;
+        }
